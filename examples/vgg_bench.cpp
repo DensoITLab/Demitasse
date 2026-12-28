@@ -64,7 +64,7 @@ std::vector<std::string>* load_synset(const std::string& filename) {
 }
 
 /*
-                show top 5 prediction resluts with synset word label
+                show top 5 prediction results with synset word label
  */
 void show_top5(const demitasse::Blob* result, std::vector<std::string>& labels) {
   int dims = result->dimensions();

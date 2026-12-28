@@ -36,7 +36,7 @@
 
     switch (orientation) {
         case UIImageOrientationDown:
-            rotate = 3; // Bottom, Rigth
+            rotate = 3; // Bottom, Right
             break;
 
         case UIImageOrientationLeft:
@@ -78,7 +78,7 @@
                   inRect: CGRectMake(0, 0, newSize.width, newSize.height)
                 fromRect: CGRectMake(0, 0, newSize.width, newSize.height)];
 
-    // create blob and copy pixcel data
+    // create blob and copy pixel data
     Blob  *blob = [[Blob alloc] init:BlobTypeFloat ext0:3 ext1:224 ext2:224 ext3:1];
     float *p    = blob.rawFloatData;
     UInt8 *d    = buffer;

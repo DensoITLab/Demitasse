@@ -50,7 +50,7 @@ Blob* Utils::load_mean_image(const std::string& blobfile, bool normalize) {
 
   std::ifstream *ifs = new std::ifstream(blobfile, std::ios::binary);
   if (ifs == nullptr) {
-    printf("Mean file is not exists.\n");
+    printf("Mean file does not exist.\n");
     return nullptr;
   }
   char* buff = (char*)malloc(buffsize * sizeof(float));

@@ -46,8 +46,8 @@ static Blob* load_mean_image(const std::string& blobfile, bool normalize = false
 
 static Blob* resize_image(const Blob* img, int w, int h);
 
-// normaize: convert pixcel value from 8bit (0 ~ 255) to (0.0 ~ 1.0)
-static Blob* load_png_image(const std::string& file_name, bool normaize = false);
+// normalize: convert pixel value from 8bit (0 ~ 255) to (0.0 ~ 1.0)
+static Blob* load_png_image(const std::string& file_name, bool normalize = false);
 
 };
 

@@ -421,7 +421,7 @@ flatbuffers::Offset<demitasse::serialize::Layer> parse_conv(
   float* weight_ptr  = (float*)mxGetData(mxWeight);
   float* weight      = (float*)malloc(sizeof(float) * weight_size);
 
-  // if imput data dim and filter dim is same, it is fully connected layer
+  // if input data dim and filter dim is same, it is fully connected layer
   if (weightDims[0] == inputForm.w
       && weightDims[1] == inputForm.h
       && weightDims[2] == inputForm.c
@@ -585,7 +585,7 @@ flatbuffers::Offset<demitasse::serialize::Layer> parse_intconv(
   // weight
   bool isConv = true;
 
-  // if imput data dim and filter dim is same, it is fully connected layer
+  // if input data dim and filter dim is same, it is fully connected layer
   if (total_in_maps == inputForm.w * inputForm.h * inputForm.c && stride == 1 && pad == 0) {
     isConv = false;
     strcpy(type_str, "intfc");
