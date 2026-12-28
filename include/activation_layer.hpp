@@ -55,7 +55,7 @@ public:
   //
   // forward
   //
-  const Blob* feedForward(const Blob* input) override; // convinient func to chain call forward -> activate
+  const Blob* feedForward(const Blob* input) override; // convenient func to chain call forward -> activate
 
 protected:
   void _resizeOutputBlob(const Blob* input);

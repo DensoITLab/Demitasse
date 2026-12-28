@@ -168,7 +168,7 @@ const Blob* Model::feedForward(Blob* input) {
 
     auto t2 = std::chrono::high_resolution_clock::now();
 
-    // convers usec -> sec
+    // converts usec -> sec
     double dt = std::chrono::duration_cast<std::chrono::microseconds>(t2 - t1).count() / 1e6;
 
     t.push_back(dt);
